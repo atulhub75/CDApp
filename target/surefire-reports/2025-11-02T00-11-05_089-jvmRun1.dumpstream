@@ -1,0 +1,4 @@
+# Created at 2025-11-02T00:11:06.395
+
+Two tests in the same suite [Opencart App Test Regression Suite] cannot have the same name: Chrome Test
+
